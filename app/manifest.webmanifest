@@ -1,4 +1,0 @@
-{"name":"Esteves Advocacia","short_name":"Esteves","description":"Avisos, prazos e clientes de cada advogado","lang":"pt-BR",
-"id":"./","start_url":"./","scope":"./","display":"standalone","background_color":"#16232f","theme_color":"#16232f",
-"icons":[{"src":"icone-192.png","sizes":"192x192","type":"image/png"},{"src":"icone-512.png","sizes":"512x512","type":"image/png"},
-{"src":"icone-512.png","sizes":"512x512","type":"image/png","purpose":"maskable"}]}
